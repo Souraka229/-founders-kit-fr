@@ -819,6 +819,7 @@ Ce repository est un répertoire structuré de ressources essentielles pour chaq
 - [Rewardful](https://www.rewardful.com/) ✨ — Suivi simple d'affiliés et parrainages pour SaaS basé Stripe.
 - [Impact](https://impact.com/)
 - [Friendbuy](https://www.friendbuy.com/)
+- [Calculateur de commissions Marquorum](https://marquorum.com/commissions-and-payouts#commission-calculator-title) – Outil gratuit, sans compte, pour estimer les commissions d’affiliation Marquorum selon l’offre, le taux et le nombre de paiements mensuels réussis. Interface en anglais.
 
 ---
 
