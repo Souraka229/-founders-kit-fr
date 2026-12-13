@@ -810,6 +810,7 @@ Ce repository est un répertoire structuré de ressources essentielles pour chaq
 - [Crunchbase](https://www.crunchbase.com/)
 - [AngelList](https://www.angellist.com/)
 - [Dealroom](https://dealroom.co/) ✨ — La base de données de référence sur les startups et VCs en Europe.
+- [Creditable](https://creditable.vc/where-to-send-a-pitch-deck) ✨ — Comparez gratuitement les consignes des fonds pour envoyer votre dossier par formulaire, par lien ou en pièce jointe. Guide en anglais.
 
 ---
 
