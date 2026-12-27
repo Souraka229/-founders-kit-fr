@@ -664,6 +664,7 @@ Ce repository est un répertoire structuré de ressources essentielles pour chaq
 - [Typefully](https://typefully.com/) ✨ — Écrire et programmer des threads Twitter/X et LinkedIn.
 - [Taplio](https://taplio.com/) ✨ — Outil de croissance LinkedIn dopé à l'IA.
 - [Hootsuite](https://hootsuite.com/)
+- [Sofia](https://www.sofia-post.com/) 🇫🇷 — Préparer des publications à partir de photos et les programmer depuis WhatsApp.
 
 ### Marketing Automation
 - [HubSpot for Startups](https://www.hubspot.com/startups)
